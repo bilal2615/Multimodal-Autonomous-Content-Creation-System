@@ -1,0 +1,67 @@
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+
+# Local agent/tool state
+.agents/
+.codex/
+basic_context.txt
+
+# Python
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Generated pipeline outputs
+outputs/
+*.metrics.json
+*.image_request.json
+*.tts_request.json
+audio_manifest.json
+video_manifest.json
+images_manifest.json
+
+# Logs, databases, and caches
+*.log
+*.jsonl
+*.db
+*.sqlite
+*.sqlite3
+.cache/
+cache/
+tmp/
+temp/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# Generated media
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.mp3
+*.wav
+*.pcm
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
